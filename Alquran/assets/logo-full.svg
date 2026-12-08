@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 100" role="img" aria-label="TKS Alfalah LLC - Alquran">
+  <g>
+    <circle cx="50" cy="50" r="48" fill="#0f4c3a"/>
+    <circle cx="50" cy="50" r="44" fill="none" stroke="#c9a227" stroke-width="1.2" opacity=".6"/>
+    <g fill="none" stroke="#c9a227" stroke-width="2.2" stroke-linejoin="round">
+      <rect x="24" y="24" width="52" height="52"/>
+      <rect x="24" y="24" width="52" height="52" transform="rotate(45 50 50)"/>
+    </g>
+    <path d="M50 61 C42 55.5 33 54.5 27 56.5 V40 C33 38 42 39 50 45 Z" fill="#faf7f0"/>
+    <path d="M50 61 C58 55.5 67 54.5 73 56.5 V40 C67 38 58 39 50 45 Z" fill="#f1e9d6"/>
+    <path d="M50 45 V61" stroke="#c9a227" stroke-width="1.4"/>
+    <g stroke="#c9a227" stroke-width="2.4" stroke-linecap="round">
+      <path d="M39 63 L61 73"/><path d="M61 63 L39 73"/>
+    </g>
+  </g>
+  <text x="114" y="50" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#0f4c3a">TKS Alfalah</text>
+  <text x="116" y="78" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3" fill="#a5841a">LLC · ALQURAN ACADEMY</text>
+</svg>
